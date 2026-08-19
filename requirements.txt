@@ -1,0 +1,10 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+streamlit>=1.28
+pytest>=7.4
+pyzbar>=0.1.9; platform_system != "Windows"
+
+# Optional heavy OCR — install separately if the environment supports it:
+# paddlepaddle
+# paddleocr
